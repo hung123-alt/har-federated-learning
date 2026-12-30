@@ -1,0 +1,18 @@
+# Dataset (download separately, see README) - never commit raw data
+UCI HAR Dataset/
+data/
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Secrets / local config
+.env
+*.local.json
+
+# OS noise
+.DS_Store
+Thumbs.db

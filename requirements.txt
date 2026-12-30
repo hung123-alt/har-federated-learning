@@ -1,0 +1,6 @@
+numpy
+scikit-learn
+matplotlib
+pandas
+# Week 2-5 (MLP + FedAvg). Uncomment when installing for the PyTorch parts:
+# torch
