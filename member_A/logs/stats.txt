@@ -1,0 +1,18 @@
+﻿Train: (7352, 561) | Test: (2947, 561)
+NaN: 0
+Min/max train: -1.0 1.0
+So nguoi train/test: 21 9
+Nguoi trung nhau: set()
+train WALKING               1226  16.7%
+train WALKING_UPSTAIRS      1073  14.6%
+train WALKING_DOWNSTAIRS     986  13.4%
+train SITTING               1286  17.5%
+train STANDING              1374  18.7%
+train LAYING                1407  19.1%
+test  WALKING                496  16.8%
+test  WALKING_UPSTAIRS       471  16.0%
+test  WALKING_DOWNSTAIRS     420  14.3%
+test  SITTING                491  16.7%
+test  STANDING               532  18.1%
+test  LAYING                 537  18.2%
+Mau/nguoi: min 281 max 409 trung binh 350.1
