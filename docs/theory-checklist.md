@@ -1,6 +1,4 @@
-# Checklist lý thuyết — phải tự giải thích được không nhìn tài liệu
 
-Giảng viên có thể hỏi bất kỳ ai. Tự kiểm tra từng mục bằng cách nói thành lời trong 30–60 giây.
 
 ## Bài toán và dữ liệu
 
